@@ -1,0 +1,14 @@
+<html>
+<head>
+<title>Nouman's Website</title>
+</head>
+<body style="background-color:black; color:white; text-align:center; font-family:Arial;">
+
+<h1>HELLO! MAIN NOUMAN HU 👋</h1>
+<p>Ye meri pehli CODING wali website hai!</p>
+<p>Mujhe Gaming aur Websites banana pasand hai.</p>
+
+<button onclick="alert('Thanks for visiting!')">Click Me</button>
+
+</body>
+</html>
