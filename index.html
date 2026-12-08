@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="SKYBITE 2040 — the future of food delivery by autonomous drone.">
+  <title>SKYBITE 2040 | Food from the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="SKYBITE home"><span class="brand-mark">S<span>✦</span></span><span>SKYBITE<small>DELIVERY FROM 2040</small></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a><a href="#menu">Explore food</a><a href="#how">How it works</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button cart-trigger" id="cartButton" aria-label="Open shopping cart">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE YEAR IS 2040 · DELIVERY REIMAGINED</div>
+        <h1>Your cravings.<br>Our <span>airspace.</span></h1>
+        <p class="hero-text">The food you love, delivered from your favourite kitchens by our autonomous drone fleet. Faster journeys. Fresher moments.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#how">Discover the future <span>↓</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>✦</i><i>◈</i><i>✧</i></div><div><strong>12,000+</strong><small>happy sky customers</small></div><div class="proof-divider"></div><div><strong>18 min</strong><small>average delivery</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="floating-tag tag-top"><span class="tag-icon">↗</span><span><b>18 min</b><small>Estimated arrival</small></span></div>
+        <div class="drone-art" aria-label="Illustration of a futuristic delivery drone">
+          <div class="drone-shadow"></div><div class="drone-wing wing-left"></div><div class="drone-wing wing-right"></div>
+          <div class="rotor rotor-a"></div><div class="rotor rotor-b"></div>
+          <div class="drone-body"><div class="drone-eye"></div><div class="drone-light"></div></div>
+          <div class="drone-arm arm-left"></div><div class="drone-arm arm-right"></div>
+          <div class="delivery-box"><span>SB</span></div>
+          <div class="drone-beam"></div>
+        </div>
+        <div class="floating-tag tag-bottom"><span class="pulse-ring">⌖</span><span><b>Sky route clear</b><small>Autonomous fleet online</small></span></div>
+        <div class="visual-caption">01 / THE NEXT DELIVERY REVOLUTION</div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong>18<span>min</span></strong><small>Average delivery</small></div><div><strong>99.8<span>%</span></strong><small>On-time arrivals</small></div><div><strong>24<span>/7</span></strong><small>Sky fleet availability</small></div><div><strong>0<span> emissions*</span></strong><small>At point of delivery</small></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading"><div><div class="eyebrow">CURATED FOR YOUR CRAVINGS</div><h2>Good food. <span>Great altitude.</span></h2><p>Explore the favourites flying across your city.</p></div><div class="menu-note">Freshly prepared · Sky-delivered</div></div>
+      <div class="menu-tools"><div class="category-list" id="categories"><button class="category active" data-category="All">All dishes</button><button class="category" data-category="Burgers">Burgers</button><button class="category" data-category="Pizza">Pizza</button><button class="category" data-category="Bowls">Bowls</button><button class="category" data-category="Desserts">Desserts</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search your cravings..." aria-label="Search food"></label></div>
+      <div class="food-grid" id="foodGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No dishes found. Try another search.</p>
+    </section>
+
+    <section class="how-section section-wrap" id="how">
+      <div class="section-heading"><div><div class="eyebrow">FROM KITCHEN TO SKY</div><h2>Three steps. <span>Zero traffic.</span></h2><p>Your favourite meal takes the express route.</p></div></div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Choose your craving</h3><p>Explore local kitchens and add your favourites to your sky-bag.</p></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-icon">✧</div><h3>We launch your drone</h3><p>Our smart fleet plans a safe route and collects your freshly packed order.</p></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-icon">⌖</div><h3>Meet your delivery</h3><p>Follow your flight and collect your meal at a designated sky-drop point.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-section section-wrap">
+      <div><div class="eyebrow">YOUR CITY, FROM A NEW ANGLE</div><h2>Ready to eat<br>above the ordinary?</h2><p>Your next favourite meal is just a flight away.</p><a class="button button-primary" href="#menu">Order something amazing <span>↗</span></a></div>
+      <div class="cta-orbit"><div class="cta-satellite">✦</div><div class="cta-core">SB<span>2040</span></div></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">S<span>✦</span></span><span>SKYBITE<small>DELIVERY FROM 2040</small></span></a><p>Good food has no traffic. © 2040 SKYBITE concept experience.</p><a href="#home">Back to top ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><div class="eyebrow">YOUR NEXT MEAL</div><h2>Your sky-bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>✧</span><h3>Your bag is taking a breather.</h3><p>Add something delicious from the menu.</p></div></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><div class="delivery-fee"><span>Sky delivery</span><span>FREE</span></div><button class="button button-primary checkout-button" id="checkoutButton">Place demo order <span>↗</span></button><small class="demo-note">Demo checkout · No payment will be collected</small></div>
+  </aside>
+
+  <div class="modal-backdrop" id="orderModal">
+    <div class="order-modal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button class="close-button modal-close" id="closeModal" aria-label="Close order confirmation">×</button>
+      <div class="success-icon">✓</div><div class="eyebrow">FLIGHT CONFIRMED</div><h2 id="orderTitle">Your order is cleared for takeoff.</h2><p id="orderSummary">Your meal is being prepared.</p>
+      <div class="tracking-card"><div class="tracking-top"><span><i class="live-dot"></i> DRONE IN FLIGHT</span><b id="eta">18 MIN</b></div><div class="flight-path"><span class="flight-point"></span><span class="flight-line"></span><span class="flight-drone">✈</span><span class="flight-point destination"></span></div><div class="tracking-labels"><span>Kitchen</span><span>Sky-drop point</span></div><div class="progress-track"><span id="progressBar"></span></div><p id="trackingStatus">Your drone is preparing for launch...</p></div>
+      <button class="button button-primary modal-done" id="doneButton">Continue exploring</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
